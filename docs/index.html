@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HybridOS 3.0 — Next-Gen Hybrid Operating System</title>
+  <style>
+    :root {
+      --bg: #050814; --glass: rgba(17, 23, 46, 0.72); --border: rgba(255, 255, 255, 0.16);
+      --blue: #0a6cf5; --cyan: #38bdf8; --pink: #f43f5e; --amber: #f59e0b; --green: #10b981;
+      --text: #f8fafc; --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body {
+      min-height: 100vh; color: var(--text); line-height: 1.6; padding: 20px; background-color: var(--bg);
+      background-image: radial-gradient(circle at 15% 20%, rgba(88, 28, 135, 0.5), transparent 45%),
+                        radial-gradient(circle at 85% 80%, rgba(225, 29, 72, 0.45), transparent 45%),
+                        linear-gradient(135deg, #050814, #120d36, #06162b);
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; }
+    .mac-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      background: rgba(10, 14, 28, 0.82); backdrop-filter: blur(20px);
+      border: 1px solid var(--border); border-radius: 18px; padding: 12px 22px; margin-bottom: 24px;
+    }
+    .pill-dev { background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45); padding: 4px 14px; border-radius: 99px; font-size: 13px; font-weight: 600; }
+    .hero { background: var(--glass); backdrop-filter: blur(24px); border: 1px solid var(--border); border-radius: 28px; padding: 46px 32px; text-align: center; margin-bottom: 22px; }
+    .hero h1 { font-size: 46px; font-weight: 800; margin-bottom: 12px; }
+    .hero h1 span { background: linear-gradient(90deg, #38bdf8, #a855f7, #f43f5e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { color: var(--muted); max-width: 660px; margin: 0 auto 24px; font-size: 16.5px; }
+    .notice { background: rgba(220, 38, 38, 0.16); border: 1px solid rgba(248, 113, 113, 0.42); border-radius: 20px; padding: 18px 22px; margin-bottom: 24px; display: flex; gap: 14px; align-items: center; }
+    .notice strong { color: #fca5a5; display: block; margin-bottom: 2px; }
+    .notice p { color: #fecaca; font-size: 14px; }
+    .preview-box { background: rgba(14, 19, 38, 0.88); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 24px; padding: 22px; margin-bottom: 24px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn { background: rgba(255,255,255,0.08); color: var(--muted); border: 1px solid var(--border); border-radius: 12px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
+    .tab-btn.active { background: var(--blue); color: #fff; border-color: var(--cyan); }
+    .sim { min-height: 170px; border-radius: 18px; padding: 22px; background: linear-gradient(135deg, #160c47, #3b0d75, #be185d); border: 1px solid rgba(255,255,255,0.2); }
+    .sim-card { background: rgba(12, 16, 34, 0.88); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px; padding: 16px 20px; max-width: 560px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 24px; }
+    .card { background: var(--glass); backdrop-filter: blur(20px); border: 1px solid var(--border); border-radius: 22px; padding: 22px; }
+    .card h3 { margin-bottom: 12px; font-size: 18px; }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--muted); }
+    .ok { color: var(--green); font-weight: 700; } .wip { color: var(--amber); font-weight: 700; } .next { color: var(--cyan); font-weight: 700; }
+    .prog-row { margin-bottom: 12px; }
+    .prog-lbl { display: flex; justify-content: space-between; font-size: 13.5px; font-weight: 600; margin-bottom: 4px; }
+    .track { height: 8px; background: rgba(255,255,255,0.1); border-radius: 99px; overflow: hidden; }
+    .fill { height: 100%; background: linear-gradient(90deg, var(--blue), var(--cyan)); border-radius: 99px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="mac-bar">
+      <strong>HybridOS 3.0 • Custom Hybrid Architecture</strong>
+      <div class="pill-dev">🚧 Pre-Alpha Build • Not Ready for Daily Use</div>
+    </nav>
+
+    <section class="hero">
+      <h1><span>HybridOS 3.0</span> Liquid Glass</h1>
+      <p>A next-generation operating system built from scratch—combining macOS 27 Liquid Glass aesthetics, Windows 12 desktop ergonomics, native Recovery &amp; Disk Utility, and built-in .exe application compatibility.</p>
+    </section>
+
+    <div class="notice">
+      <div style="font-size:24px;">⚠️</div>
+      <div>
+        <strong>Early Development Preview — Not Ready for Production Use</strong>
+        <p>HybridOS 3.0 is currently in active development. Core subsystems, GPU acceleration pipelines, and storage persistence are still being built and tested in virtualized and dedicated test machines.</p>
+      </div>
+    </div>
+
+    <section class="preview-box">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="showSim('desktop', this)">Windows 12 + macOS 27 Desktop</button>
+        <button class="tab-btn" onclick="showSim('cc', this)">macOS 27 Control Center</button>
+        <button class="tab-btn" onclick="showSim('explorer', this)">Rounded File Explorer</button>
+        <button class="tab-btn" onclick="showSim('recovery', this)">Native Recovery &amp; Disk Utility</button>
+      </div>
+      <div class="sim">
+        <div class="sim-card" id="sim-content">
+          <h4 style="color:#38bdf8; margin-bottom:6px;">Liquid Glass Desktop Environment</h4>
+          <p style="font-size:14px; color:#e2e8f0;">Dynamic Waves backdrop, live clock &amp; weather widget, floating glass Dock, 6×3 animated Start Menu, rubber-band drag selection, right-click context menus, and inline F2 file renaming.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>📊 Subsystem Progress</h3>
+        <div class="prog-row"><div class="prog-lbl"><span>Liquid Glass Desktop &amp; Compositor</span><span>85%</span></div><div class="track"><div class="fill" style="width:85%"></div></div></div>
+        <div class="prog-row"><div class="prog-lbl"><span>Native Recovery, Disk Utility &amp; Setup</span><span>80%</span></div><div class="track"><div class="fill" style="width:80%"></div></div></div>
+        <div class="prog-row"><div class="prog-lbl"><span>Control Center &amp; System Settings</span><span>75%</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+        <div class="prog-row"><div class="prog-lbl"><span>Hardware GPU &amp; .EXE Runtime</span><span>55%</span></div><div class="track"><div class="fill" style="width:55%"></div></div></div>
+      </div>
+      <div class="card">
+        <h3>✅ Built &amp; Working</h3>
+        <ul>
+          <li><span class="ok">[Ready]</span> Custom Liquid Glass Window Manager &amp; Animations</li>
+          <li><span class="ok">[Ready]</span> Top Menu Bar + Animated macOS 27 Control Center</li>
+          <li><span class="ok">[Ready]</span> Windows 12 Start Menu, Dock &amp; Rounded File Explorer</li>
+          <li><span class="ok">[Ready]</span> Drag Selection Box, Context Menus &amp; F2 Rename</li>
+          <li><span class="ok">[Ready]</span> Notes &amp; Code Studio, Calculator &amp; Web Browser</li>
+          <li><span class="ok">[Ready]</span> Audio Chime Test, Speaker Selector &amp; Network Scanner</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🚧 In Development &amp; Next</h3>
+        <ul>
+          <li><span class="wip">[WIP]</span> Bare-metal widescreen GPU mode-setting</li>
+          <li><span class="wip">[WIP]</span> Full SSD persistence &amp; boot handover</li>
+          <li><span class="wip">[WIP]</span> Native .exe / .msi compatibility runtime tuning</li>
+          <li><span class="next">[Next]</span> Official public ISO image &amp; USB flasher</li>
+          <li><span class="next">[Next]</span> Window snapping, virtual desktops &amp; App Store</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>HybridOS 3.0 • Custom Operating System Built From Scratch • Pre-Alpha Development Build</footer>
+  </div>
+
+  <script>
+    const views = {
+      desktop: ["Liquid Glass Desktop Environment", "Dynamic Waves backdrop, live clock & weather widget, floating glass Dock, 6×3 animated Start Menu, rubber-band drag selection, right-click context menus, and inline F2 file renaming."],
+      cc: ["macOS 27 Animated Control Center", "Anchored in the top-right menu bar with slide-down & fade-in motion, Wi-Fi/Ethernet status pills, Bluetooth & Focus toggles, Media Chime player, and real Display & Sound sliders."],
+      explorer: ["Windows 12 Rounded File Explorer", "Translucent dark-glass file manager with 20px rounded corners, Places sidebar, instant folder & file creation, right-click actions, and direct .exe launching."],
+      recovery: ["Native Recovery & Disk Utility", "Pre-boot recovery environment featuring physical drive detection, GPT partition formatting, bare-metal SSD installation progress, and a 4-step Setup Assistant."]
+    };
+    function showSim(key, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('sim-content').innerHTML = `<h4 style="color:#38bdf8; margin-bottom:6px;">${views[key][0]}</h4><p style="font-size:14px; color:#e2e8f0;">${views[key][1]}</p>`;
+    }
+  </script>
+</body>
+</html>
